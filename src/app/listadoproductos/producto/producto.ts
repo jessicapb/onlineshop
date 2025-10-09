@@ -7,5 +7,6 @@ import { Component } from '@angular/core';
     styleUrl: './producto.css'
 })
 export class Producto {
-    information = 'Descripción: Nuevo Producto, Precio: $100'
+    description = 'Nuevo Producto';
+    price = 100;
 }
